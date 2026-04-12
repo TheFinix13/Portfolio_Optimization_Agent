@@ -1,0 +1,3 @@
+account_id,symbol,asset_type,quantity,avg_cost,market_price,currency
+cedar_main,QZWX,etf,15,390.00,445.00,USD
+cedar_main,QFJX,stock,8,365.00,412.80,USD

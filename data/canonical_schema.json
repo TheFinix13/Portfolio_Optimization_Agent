@@ -1,0 +1,58 @@
+{
+  "accounts": [
+    {
+      "account_id": "string",
+      "platform": "string",
+      "base_currency": "USD",
+      "account_type": "brokerage"
+    }
+  ],
+  "positions": [
+    {
+      "account_id": "string",
+      "symbol": "string",
+      "asset_type": "stock|etf|reit|commodity",
+      "quantity": 0.0,
+      "avg_cost": 0.0,
+      "market_price": 0.0,
+      "currency": "USD"
+    }
+  ],
+  "transactions": [
+    {
+      "account_id": "string",
+      "symbol": "string",
+      "side": "buy|sell|dividend",
+      "quantity": 0.0,
+      "price": 0.0,
+      "timestamp": "ISO8601",
+      "fee": 0.0,
+      "currency": "USD"
+    }
+  ],
+  "cash_balances": [
+    {
+      "account_id": "string",
+      "amount": 0.0,
+      "currency": "USD"
+    }
+  ],
+  "fx_rates": [
+    {
+      "base": "USD",
+      "quote": "NGN",
+      "rate": 0.0,
+      "as_of": "YYYY-MM-DD"
+    }
+  ],
+  "dividend_events": [
+    {
+      "symbol": "string",
+      "ex_date": "YYYY-MM-DD",
+      "record_date": "YYYY-MM-DD",
+      "pay_date": "YYYY-MM-DD",
+      "amount": 0.0,
+      "currency": "USD"
+    }
+  ]
+}

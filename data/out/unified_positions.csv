@@ -1,0 +1,9 @@
+account_id,symbol,asset_type,quantity,avg_cost,market_price,currency,platform,data_source,fx_to_usd,market_price_usd,position_value_usd,cost_basis_usd,unrealized_pnl_usd
+alder_main,SPY,etf,12,465.1,510.25,USD,alder,csv,1.0,510.25,6123.0,5581.200000000001,541.7999999999993
+alder_main,QMKX,stock,25,175.0,191.2,USD,alder,csv,1.0,191.2,4780.0,4375.0,405.0
+cedar_main,QZWX,etf,15,390.0,445.0,USD,cedar,csv,1.0,445.0,6675.0,5850.0,825.0
+cedar_main,QFJX,stock,8,365.0,412.8,USD,cedar,csv,1.0,412.8,3302.4,2920.0,382.4000000000001
+birch_main,0700.HK,stock,120,290.0,315.0,HKD,birch,csv,0.128,40.32,4838.4,4454.400000000001,383.9999999999991
+birch_main,9988.HK,stock,60,78.0,84.0,HKD,birch,csv,0.128,10.752,645.12,599.04,46.08000000000004
+maple_main,VNQ,reit,40,84.0,87.5,USD,maple,csv,1.0,87.5,3500.0,3360.0,140.0
+maple_main,QRDX,commodity,18,191.0,206.4,USD,maple,csv,1.0,206.4,3715.2000000000003,3438.0,277.2000000000003

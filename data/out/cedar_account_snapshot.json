@@ -1,0 +1,15 @@
+{
+  "platform": "cedar",
+  "data_source": "csv",
+  "portfolio": {
+    "actual_value": 9977.4,
+    "cash": null,
+    "unsettled_cash": null,
+    "withdrawal_cash": null,
+    "currency_code": "USD"
+  },
+  "breakdown": {
+    "equity_value": 9977.4
+  },
+  "exchange_rates": {}
+}
