@@ -55,3 +55,8 @@ Open these in browser:
 For Alder and Cedar, MVP starts with CSV-first ingestion to avoid API blockers.
 
 See live API onboarding guide: `docs/broker_api_onboarding.md`.
+
+## Names
+
+Every ticker and broker name in this repository is made up. To run the hub on
+real records, put a `hub_names.json` beside them (see `app/core/local_names.py`).

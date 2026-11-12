@@ -3,15 +3,25 @@ import json
 
 import pandas as pd
 from fastapi import FastAPI
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.core.env_utils import load_project_env
+from app.web.assets_hub import STATIC_DIR
+from app.web.assets_hub import router as assets_hub_router
 
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = ROOT / "data" / "out"
 load_project_env(ROOT)
 app = FastAPI(title="Global Portfolio Assistant API", version="0.1.0")
+app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+app.include_router(assets_hub_router)
+
+
+@app.get("/", include_in_schema=False)
+def root() -> RedirectResponse:
+    return RedirectResponse(url="/assets")
 
 
 @app.get("/health")
@@ -147,6 +157,7 @@ def dashboard():
       <head><title>Global Portfolio Dashboard</title></head>
       <body>
         <h1>Global Portfolio Dashboard</h1>
+        <p>Pipeline output only. The private assets hub is at <a href="/assets">/assets</a>.</p>
         <h2>Platform Summary</h2>
         {summary_html}
         <h2>Alder Positions</h2>

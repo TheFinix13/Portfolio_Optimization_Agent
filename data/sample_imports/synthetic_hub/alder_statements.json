@@ -1,0 +1,2346 @@
+[
+ {
+  "file": "synthetic__September 30, 2025 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 3200.0,
+    "year": 3200.0
+   },
+   "deposits": {
+    "period": 310.0,
+    "year": 310.0
+   },
+   "dividend_interest": {
+    "period": 3.14,
+    "year": 12.61
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 674.43,
+    "year": 674.43
+   },
+   "ending": {
+    "period": 3874.43,
+    "year": 3874.43
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "09/05/2025",
+    "settle_date": "09/05/2025",
+    "type": "BUY",
+    "amount": -103.24,
+    "text": "QVFX - QVFX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "09/05/2025",
+    "settle_date": "09/05/2025",
+    "type": "DIV",
+    "amount": 0.57,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIV:QRLX(1.4866/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/05/2025",
+    "settle_date": "09/05/2025",
+    "type": "DIVNRA",
+    "amount": -0.17,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIVNRA:QRLX(1.4866/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "09/09/2025",
+    "settle_date": "09/09/2025",
+    "type": "DIV",
+    "amount": 0.47,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIV:QCGX(1.1254/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/09/2025",
+    "settle_date": "09/09/2025",
+    "type": "DIVNRA",
+    "amount": -0.14,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIVNRA:QCGX(1.1254/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "09/13/2025",
+    "settle_date": "09/13/2025",
+    "type": "DIV",
+    "amount": 0.63,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIV:QWTX(1.2274/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/13/2025",
+    "settle_date": "09/13/2025",
+    "type": "DIVNRA",
+    "amount": -0.19,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIVNRA:QWTX(1.2274/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 28.72,
+  "period": [
+   "September 01, 2025",
+   "September 30, 2025"
+  ]
+ },
+ {
+  "file": "synthetic__December 31, 2025 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 3874.43,
+    "year": 3874.43
+   },
+   "deposits": {
+    "period": 120.0,
+    "year": 120.0
+   },
+   "dividend_interest": {
+    "period": 6.28,
+    "year": 7.72
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 371.58,
+    "year": 371.58
+   },
+   "ending": {
+    "period": 4246.01,
+    "year": 4246.01
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "12/05/2025",
+    "settle_date": "12/05/2025",
+    "type": "BUY",
+    "amount": -96.05,
+    "text": "QBRX - QBRX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "12/02/2025",
+    "settle_date": "12/02/2025",
+    "type": "DIV",
+    "amount": 0.34,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIV:QVFX(1.3462/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "12/02/2025",
+    "settle_date": "12/02/2025",
+    "type": "DIVNRA",
+    "amount": -0.1,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIVNRA:QVFX(1.3462/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "12/06/2025",
+    "settle_date": "12/06/2025",
+    "type": "DIV",
+    "amount": 0.98,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIV:QWNX(1.2612/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "12/06/2025",
+    "settle_date": "12/06/2025",
+    "type": "DIVNRA",
+    "amount": -0.29,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIVNRA:QWNX(1.2612/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "12/10/2025",
+    "settle_date": "12/10/2025",
+    "type": "DIV",
+    "amount": 0.93,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIV:QHGX(0.9954/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "12/10/2025",
+    "settle_date": "12/10/2025",
+    "type": "DIVNRA",
+    "amount": -0.28,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIVNRA:QHGX(0.9954/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 26.9,
+  "period": [
+   "December 01, 2025",
+   "December 31, 2025"
+  ]
+ },
+ {
+  "file": "synthetic__January 31, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 4246.01,
+    "year": 4246.01
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 5.52,
+    "year": 26.45
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 533.84,
+    "year": 533.84
+   },
+   "ending": {
+    "period": 4779.85,
+    "year": 4779.85
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "01/05/2026",
+    "settle_date": "01/05/2026",
+    "type": "BUY",
+    "amount": -96.57,
+    "text": "QGJX - QGJX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "01/05/2026",
+    "settle_date": "01/05/2026",
+    "type": "DIV",
+    "amount": 0.95,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIV:QRLX(1.6068/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "01/05/2026",
+    "settle_date": "01/05/2026",
+    "type": "DIVNRA",
+    "amount": -0.28,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIVNRA:QRLX(1.6068/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "01/09/2026",
+    "settle_date": "01/09/2026",
+    "type": "DIV",
+    "amount": 1.07,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIV:QCGX(0.3683/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "01/09/2026",
+    "settle_date": "01/09/2026",
+    "type": "DIVNRA",
+    "amount": -0.32,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIVNRA:QCGX(0.3683/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "01/13/2026",
+    "settle_date": "01/13/2026",
+    "type": "DIV",
+    "amount": 0.57,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIV:QWTX(0.6541/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "01/13/2026",
+    "settle_date": "01/13/2026",
+    "type": "DIVNRA",
+    "amount": -0.17,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIVNRA:QWTX(0.6541/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 8.73,
+  "period": [
+   "January 01, 2026",
+   "January 31, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__February 28, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 4779.85,
+    "year": 4779.85
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 8.18,
+    "year": 8.99
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 347.71,
+    "year": 347.71
+   },
+   "ending": {
+    "period": 5127.56,
+    "year": 5127.56
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "02/05/2026",
+    "settle_date": "02/05/2026",
+    "type": "BUY",
+    "amount": -96.01,
+    "text": "QDCX - QDCX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "02/04/2026",
+    "settle_date": "02/04/2026",
+    "type": "DIV",
+    "amount": 1.04,
+    "text": "QFSX - QFSX SYNTHETIC COM - DIV:QFSX(0.8096/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "02/04/2026",
+    "settle_date": "02/04/2026",
+    "type": "DIVNRA",
+    "amount": -0.31,
+    "text": "QFSX - QFSX SYNTHETIC COM - DIVNRA:QFSX(0.8096/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "02/08/2026",
+    "settle_date": "02/08/2026",
+    "type": "DIV",
+    "amount": 0.38,
+    "text": "QCDX - QCDX SYNTHETIC COM - DIV:QCDX(1.7397/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "02/08/2026",
+    "settle_date": "02/08/2026",
+    "type": "DIVNRA",
+    "amount": -0.11,
+    "text": "QCDX - QCDX SYNTHETIC COM - DIVNRA:QCDX(1.7397/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "02/12/2026",
+    "settle_date": "02/12/2026",
+    "type": "DIV",
+    "amount": 0.71,
+    "text": "QKVX - QKVX SYNTHETIC COM - DIV:QKVX(1.4826/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "02/12/2026",
+    "settle_date": "02/12/2026",
+    "type": "DIVNRA",
+    "amount": -0.21,
+    "text": "QKVX - QKVX SYNTHETIC COM - DIVNRA:QKVX(1.4826/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 11.16,
+  "period": [
+   "February 01, 2026",
+   "February 28, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__March 31, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 5127.56,
+    "year": 5127.56
+   },
+   "deposits": {
+    "period": 310.0,
+    "year": 310.0
+   },
+   "dividend_interest": {
+    "period": 3.26,
+    "year": 7.05
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 563.67,
+    "year": 563.67
+   },
+   "ending": {
+    "period": 5691.23,
+    "year": 5691.23
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "03/05/2026",
+    "settle_date": "03/05/2026",
+    "type": "BUY",
+    "amount": -99.27,
+    "text": "QCKX - QCKX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "03/03/2026",
+    "settle_date": "03/03/2026",
+    "type": "DIV",
+    "amount": 0.21,
+    "text": "QDCX - QDCX SYNTHETIC COM - DIV:QDCX(0.6883/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "03/03/2026",
+    "settle_date": "03/03/2026",
+    "type": "DIVNRA",
+    "amount": -0.06,
+    "text": "QDCX - QDCX SYNTHETIC COM - DIVNRA:QDCX(0.6883/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "03/07/2026",
+    "settle_date": "03/07/2026",
+    "type": "DIV",
+    "amount": 0.22,
+    "text": "QGWX - QGWX SYNTHETIC COM - DIV:QGWX(1.4342/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "03/07/2026",
+    "settle_date": "03/07/2026",
+    "type": "DIVNRA",
+    "amount": -0.07,
+    "text": "QGWX - QGWX SYNTHETIC COM - DIVNRA:QGWX(1.4342/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "03/11/2026",
+    "settle_date": "03/11/2026",
+    "type": "DIV",
+    "amount": 0.24,
+    "text": "QTPX - QTPX SYNTHETIC COM - DIV:QTPX(1.1065/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "03/11/2026",
+    "settle_date": "03/11/2026",
+    "type": "DIVNRA",
+    "amount": -0.07,
+    "text": "QTPX - QTPX SYNTHETIC COM - DIVNRA:QTPX(1.1065/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 33.78,
+  "period": [
+   "March 01, 2026",
+   "March 31, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__April 30, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 5691.23,
+    "year": 5691.23
+   },
+   "deposits": {
+    "period": 120.0,
+    "year": 120.0
+   },
+   "dividend_interest": {
+    "period": 3.86,
+    "year": 31.94
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": -335.03,
+    "year": -335.03
+   },
+   "ending": {
+    "period": 5356.2,
+    "year": 5356.2
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "04/05/2026",
+    "settle_date": "04/05/2026",
+    "type": "BUY",
+    "amount": -96.79,
+    "text": "QFJX - QFJX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "04/02/2026",
+    "settle_date": "04/02/2026",
+    "type": "DIV",
+    "amount": 0.9,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIV:QVFX(1.4295/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "04/02/2026",
+    "settle_date": "04/02/2026",
+    "type": "DIVNRA",
+    "amount": -0.27,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIVNRA:QVFX(1.4295/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "04/06/2026",
+    "settle_date": "04/06/2026",
+    "type": "DIV",
+    "amount": 1.02,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIV:QWNX(1.3945/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "04/06/2026",
+    "settle_date": "04/06/2026",
+    "type": "DIVNRA",
+    "amount": -0.31,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIVNRA:QWNX(1.3945/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "04/10/2026",
+    "settle_date": "04/10/2026",
+    "type": "DIV",
+    "amount": 0.25,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIV:QHGX(0.2706/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "04/10/2026",
+    "settle_date": "04/10/2026",
+    "type": "DIVNRA",
+    "amount": -0.07,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIVNRA:QHGX(0.2706/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 6.6,
+  "period": [
+   "April 01, 2026",
+   "April 30, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__May 31, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 5356.2,
+    "year": 5356.2
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 4.02,
+    "year": 12.82
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": -445.94,
+    "year": -445.94
+   },
+   "ending": {
+    "period": 4910.26,
+    "year": 4910.26
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFSX",
+    "name": "QFSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "05/05/2026",
+    "settle_date": "05/05/2026",
+    "type": "BUY",
+    "amount": -96.34,
+    "text": "QFSX - QFSX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "05/05/2026",
+    "settle_date": "05/05/2026",
+    "type": "DIV",
+    "amount": 0.8,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIV:QRLX(0.7335/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "05/05/2026",
+    "settle_date": "05/05/2026",
+    "type": "DIVNRA",
+    "amount": -0.24,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIVNRA:QRLX(0.7335/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "05/09/2026",
+    "settle_date": "05/09/2026",
+    "type": "DIV",
+    "amount": 1.13,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIV:QCGX(0.1580/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "05/09/2026",
+    "settle_date": "05/09/2026",
+    "type": "DIVNRA",
+    "amount": -0.34,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIVNRA:QCGX(0.1580/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "05/13/2026",
+    "settle_date": "05/13/2026",
+    "type": "DIV",
+    "amount": 0.16,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIV:QWTX(1.0147/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "05/13/2026",
+    "settle_date": "05/13/2026",
+    "type": "DIVNRA",
+    "amount": -0.05,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIVNRA:QWTX(1.0147/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 22.69,
+  "period": [
+   "May 01, 2026",
+   "May 31, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__June 30, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 4910.26,
+    "year": 4910.26
+   },
+   "deposits": {
+    "period": 120.0,
+    "year": 120.0
+   },
+   "dividend_interest": {
+    "period": 7.72,
+    "year": 34.23
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": -51.09,
+    "year": -51.09
+   },
+   "ending": {
+    "period": 4859.17,
+    "year": 4859.17
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFSX",
+    "name": "QFSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHFX",
+    "name": "QHFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "06/05/2026",
+    "settle_date": "06/05/2026",
+    "type": "BUY",
+    "amount": -96.41,
+    "text": "QHFX - QHFX SYNTHETIC COM - BUY"
+   },
+   {
+    "trade_date": "06/04/2026",
+    "settle_date": "06/04/2026",
+    "type": "DIV",
+    "amount": 0.2,
+    "text": "QFSX - QFSX SYNTHETIC COM - DIV:QFSX(0.9376/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "06/04/2026",
+    "settle_date": "06/04/2026",
+    "type": "DIVNRA",
+    "amount": -0.06,
+    "text": "QFSX - QFSX SYNTHETIC COM - DIVNRA:QFSX(0.9376/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "06/08/2026",
+    "settle_date": "06/08/2026",
+    "type": "DIV",
+    "amount": 0.71,
+    "text": "QCDX - QCDX SYNTHETIC COM - DIV:QCDX(0.5145/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "06/08/2026",
+    "settle_date": "06/08/2026",
+    "type": "DIVNRA",
+    "amount": -0.21,
+    "text": "QCDX - QCDX SYNTHETIC COM - DIVNRA:QCDX(0.5145/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "06/12/2026",
+    "settle_date": "06/12/2026",
+    "type": "DIV",
+    "amount": 0.97,
+    "text": "QKVX - QKVX SYNTHETIC COM - DIV:QKVX(0.5437/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "06/12/2026",
+    "settle_date": "06/12/2026",
+    "type": "DIVNRA",
+    "amount": -0.29,
+    "text": "QKVX - QKVX SYNTHETIC COM - DIVNRA:QKVX(0.5437/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 6.37,
+  "period": [
+   "June 01, 2026",
+   "June 30, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__July 31, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 4859.17,
+    "year": 4859.17
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 2.93,
+    "year": 9.92
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 661.34,
+    "year": 661.34
+   },
+   "ending": {
+    "period": 5520.51,
+    "year": 5520.51
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFSX",
+    "name": "QFSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHFX",
+    "name": "QHFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "07/03/2026",
+    "settle_date": "07/03/2026",
+    "type": "DIV",
+    "amount": 0.67,
+    "text": "QDCX - QDCX SYNTHETIC COM - DIV:QDCX(1.0834/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "07/03/2026",
+    "settle_date": "07/03/2026",
+    "type": "DIVNRA",
+    "amount": -0.2,
+    "text": "QDCX - QDCX SYNTHETIC COM - DIVNRA:QDCX(1.0834/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "07/07/2026",
+    "settle_date": "07/07/2026",
+    "type": "DIV",
+    "amount": 0.8,
+    "text": "QGWX - QGWX SYNTHETIC COM - DIV:QGWX(1.7792/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "07/07/2026",
+    "settle_date": "07/07/2026",
+    "type": "DIVNRA",
+    "amount": -0.24,
+    "text": "QGWX - QGWX SYNTHETIC COM - DIVNRA:QGWX(1.7792/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "07/11/2026",
+    "settle_date": "07/11/2026",
+    "type": "DIV",
+    "amount": 0.76,
+    "text": "QTPX - QTPX SYNTHETIC COM - DIV:QTPX(1.1050/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "07/11/2026",
+    "settle_date": "07/11/2026",
+    "type": "DIVNRA",
+    "amount": -0.23,
+    "text": "QTPX - QTPX SYNTHETIC COM - DIVNRA:QTPX(1.1050/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 11.81,
+  "period": [
+   "July 01, 2026",
+   "July 31, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__August 31, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 5520.51,
+    "year": 5520.51
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 5.92,
+    "year": 32.36
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": 159.74,
+    "year": 159.74
+   },
+   "ending": {
+    "period": 5680.25,
+    "year": 5680.25
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFSX",
+    "name": "QFSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHFX",
+    "name": "QHFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "08/02/2026",
+    "settle_date": "08/02/2026",
+    "type": "DIV",
+    "amount": 0.13,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIV:QVFX(0.6748/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "08/02/2026",
+    "settle_date": "08/02/2026",
+    "type": "DIVNRA",
+    "amount": -0.04,
+    "text": "QVFX - QVFX SYNTHETIC COM - DIVNRA:QVFX(0.6748/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "08/06/2026",
+    "settle_date": "08/06/2026",
+    "type": "DIV",
+    "amount": 0.46,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIV:QWNX(0.2297/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "08/06/2026",
+    "settle_date": "08/06/2026",
+    "type": "DIVNRA",
+    "amount": -0.14,
+    "text": "QWNX - QWNX SYNTHETIC COM - DIVNRA:QWNX(0.2297/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "08/10/2026",
+    "settle_date": "08/10/2026",
+    "type": "DIV",
+    "amount": 0.18,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIV:QHGX(0.5273/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "08/10/2026",
+    "settle_date": "08/10/2026",
+    "type": "DIVNRA",
+    "amount": -0.05,
+    "text": "QHGX - QHGX SYNTHETIC COM - DIVNRA:QHGX(0.5273/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 22.35,
+  "period": [
+   "August 01, 2026",
+   "August 31, 2026"
+  ]
+ },
+ {
+  "file": "synthetic__September 30, 2026 Statement.pdf",
+  "valuation": {
+   "beginning": {
+    "period": 5680.25,
+    "year": 5680.25
+   },
+   "deposits": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "dividend_interest": {
+    "period": 4.29,
+    "year": 19.99
+   },
+   "withdrawals": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "other_activity": {
+    "period": 0.0,
+    "year": 0.0
+   },
+   "net_change": {
+    "period": -86.0,
+    "year": -86.0
+   },
+   "ending": {
+    "period": 5594.25,
+    "year": 5594.25
+   }
+  },
+  "holdings": [
+   {
+    "symbol": "QBCX",
+    "name": "QBCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBPX",
+    "name": "QBPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QBRX",
+    "name": "QBRX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCDX",
+    "name": "QCDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCGX",
+    "name": "QCGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCKX",
+    "name": "QCKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCLX",
+    "name": "QCLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QCTX",
+    "name": "QCTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QDCX",
+    "name": "QDCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFDX",
+    "name": "QFDX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFJX",
+    "name": "QFJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QFSX",
+    "name": "QFSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGJX",
+    "name": "QGJX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QGWX",
+    "name": "QGWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHFX",
+    "name": "QHFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QHGX",
+    "name": "QHGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKNX",
+    "name": "QKNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKTX",
+    "name": "QKTX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QKVX",
+    "name": "QKVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QLKX",
+    "name": "QLKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QMKX",
+    "name": "QMKX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNCX",
+    "name": "QNCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNGX",
+    "name": "QNGX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QNMX",
+    "name": "QNMX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPVX",
+    "name": "QPVX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QPWX",
+    "name": "QPWX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRCX",
+    "name": "QRCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRHX",
+    "name": "QRHX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QRLX",
+    "name": "QRLX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QSSX",
+    "name": "QSSX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QTPX",
+    "name": "QTPX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVCX",
+    "name": "QVCX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QVFX",
+    "name": "QVFX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWNX",
+    "name": "QWNX SYNTHETIC COM"
+   },
+   {
+    "symbol": "QWTX",
+    "name": "QWTX SYNTHETIC COM"
+   }
+  ],
+  "activity": [
+   {
+    "trade_date": "09/05/2026",
+    "settle_date": "09/05/2026",
+    "type": "DIV",
+    "amount": 0.85,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIV:QRLX(0.9658/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/05/2026",
+    "settle_date": "09/05/2026",
+    "type": "DIVNRA",
+    "amount": -0.26,
+    "text": "QRLX - QRLX SYNTHETIC COM - DIVNRA:QRLX(0.9658/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "09/09/2026",
+    "settle_date": "09/09/2026",
+    "type": "DIV",
+    "amount": 0.1,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIV:QCGX(0.7279/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/09/2026",
+    "settle_date": "09/09/2026",
+    "type": "DIVNRA",
+    "amount": -0.03,
+    "text": "QCGX - QCGX SYNTHETIC COM - DIVNRA:QCGX(0.7279/sh):NRA withholding @30.00% 0 0.00"
+   },
+   {
+    "trade_date": "09/13/2026",
+    "settle_date": "09/13/2026",
+    "type": "DIV",
+    "amount": 1.11,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIV:QWTX(0.9579/sh):TAXCD:A 0 0.00"
+   },
+   {
+    "trade_date": "09/13/2026",
+    "settle_date": "09/13/2026",
+    "type": "DIVNRA",
+    "amount": -0.33,
+    "text": "QWTX - QWTX SYNTHETIC COM - DIVNRA:QWTX(0.9579/sh):NRA withholding @30.00% 0 0.00"
+   }
+  ],
+  "cash_sweep": 19.2,
+  "period": [
+   "September 01, 2026",
+   "September 30, 2026"
+  ]
+ }
+]

@@ -4,3 +4,34 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+
+# Private portfolio data must never enter this repo. The hub reads it
+# read-only from PORTFOLIO_PRIVATE_DIR, outside the working tree.
+data/private/
+data/cache/
+data/out/
+*holdings.csv
+*transactions.csv
+*monthly_contributions.csv
+*alder_statements.json
+DATA_NOTES.md
+portfolio_analysis.md
+reconcile_report.md
+# Yahoo price cache lives beside the private dataset; never in the repo.
+price_cache/
+
+# Paper-agent ledgers and research inputs live beside the private dataset
+# (or a temp folder in synthetic mode); never in the repo.
+proposals.jsonl
+blocked_or_allowed.jsonl
+proposal_scores.jsonl
+monthly_plans.jsonl
+cash_snapshot.csv
+exit_triggers.json
+research_table.json
+
+# The synthetic dataset is the one exception: generated, fake, committed.
+!data/sample_imports/synthetic_hub/holdings.csv
+!data/sample_imports/synthetic_hub/transactions.csv
+!data/sample_imports/synthetic_hub/monthly_contributions.csv
+!data/sample_imports/synthetic_hub/alder_statements.json
